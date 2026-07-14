@@ -1,13 +1,13 @@
 # 👋 Hi, I'm Tobalo!
 
-Actively maintain and buildimg y2.dev, fort-os.com, fwtx.city, constellation-overwatch.dev
+Actively maintain and building https://y2.dev, https://fwtx.city, https://constellation-overwatch.dev
 
 ## 🕵🏽‍♂️ Current Tech Focus
 - Value & Outcome driven AI agents
 - Knowledge Base, Knowledge Graphs, and Unstructured Data cleaning
 - EdgeAI
 - KVM + MicroVM (Firecracker + GPU) service orchestration
--  real time signal interfaces via d*
+- Real time signal interfaces
 - Unikernels
 - Data Ontologies
 - Global state management for multi-domain data primitives
