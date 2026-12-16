@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Tobalo!
 
-Actively maintain and building https://y2.dev, https://fwtx.city, https://constellation-overwatch.dev
+Actively maintain and building https://y2.dev, https://fwtx.city, https://funkyrouter.ai, https://vaqueros.dev, https://faenor.tech
 
 ## 🕵🏽‍♂️ Current Tech Focus
 - Value & Outcome driven AI agents
